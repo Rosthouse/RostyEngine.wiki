@@ -19,3 +19,11 @@ The marble is part of this layer.
 This layer consists of objects that do not collide with the marble, but fire events on a contact.
 * Triggers
 * Effect areas
+
+#Objects
+Each level object can have a lisst of properties. 
+
+| Property | Document |
+| --------------- | ------------------------------------------------ |
+| onCollision | Script that gets executed when something collides with this object |
+| isSensor | Flag to set wheter this object is (just) a sensor |
